@@ -1,0 +1,85 @@
+schema_version = 1
+experiment_type = "cross_log"
+name = "cross-setup-front-pod-v2-full-v6-child-independent"
+pipeline = "front"
+time_basis = "active"
+training_window = "full_log"
+evaluation_window = "full_log"
+include_diagonal = true
+trainers = ["self-supervised", "oracle-power", "oracle-binned-median"]
+oracle_bins = 100
+
+# Frozen November 26 paper cohort. Each selected child is treated as a
+# recording, including the seven Slayer segments and the pre-shift Tyee 6 slice.
+cohort = "front-default, usable, pod_version=2"
+cohort_date = "2026-11-28"
+
+logs = [
+  # Specialized Stumpjumper, pod v2
+  "log-0046",
+  "log-0048",
+  "log-0049",
+  "log-0054",
+  "log-0055",
+  "log-0056",
+  "log-0058",
+  "log-0063",
+  "log-0071_183",
+  "log-0072_184",
+  "log-0073_185",
+
+  # Transition TR11, pod v2
+  "log-0078-valid",
+  "log-0079",
+  "log-0080-valid",
+  "log-0081",
+  "log-0098",
+  "log-0099",
+
+  # Transition TR11 2025, pod v2
+  "log-0113",
+  "log-0115",
+  "log-0116",
+  "log-0117",
+  "log-0118",
+  "log-0119",
+  "log-0120",
+  "log-0122",
+  "log-0125",
+  "log-0126",
+  "log-0127",
+  "log-0129",
+  "log-0132",
+  "log-0133",
+
+  # Rocky Mountain Slayer, pod v2; seven chunks from five parent recordings.
+  "log-0145-filtered-c01",
+  "log-0147-filtered-c01",
+  "log-0147-filtered-c02",
+  "log-0151-filtered-c01",
+  "log-0152-filtered-c01",
+  "log-0152-filtered-c02",
+  "log-0155-filtered-c01",
+
+  # Propain Tyee 6, pod v2
+  "log-0168",
+  "log-0170",
+  "log-0172",
+  "log-0169-first-450s",
+]
+
+[setup_logs]
+stumpjumper_pod_v2 = ["log-0046", "log-0048", "log-0049", "log-0054", "log-0055", "log-0056", "log-0058", "log-0063", "log-0071_183", "log-0072_184", "log-0073_185"]
+tr11_pod_v2 = ["log-0078-valid", "log-0079", "log-0080-valid", "log-0081", "log-0098", "log-0099"]
+tr11_2025_pod_v2 = ["log-0113", "log-0115", "log-0116", "log-0117", "log-0118", "log-0119", "log-0120", "log-0122", "log-0125", "log-0126", "log-0127", "log-0129", "log-0132", "log-0133"]
+slayer_pod_v2 = ["log-0145-filtered-c01", "log-0147-filtered-c01", "log-0147-filtered-c02", "log-0151-filtered-c01", "log-0152-filtered-c01", "log-0152-filtered-c02", "log-0155-filtered-c01"]
+
+# Preserve the original analysis key and bootstrap ordering after relabeling.
+tyee_6_pod_v2 = ["log-0168", "log-0170", "log-0172", "log-0169-first-450s"]
+
+[setup_labels]
+stumpjumper_pod_v2 = "Stumpjumper / pod v2"
+tr11_pod_v2 = "TR11 / pod v2"
+tr11_2025_pod_v2 = "TR11 2025 / pod v2"
+slayer_pod_v2 = "Slayer / pod v2"
+tyee_6_pod_v2 = "Tyee 6 / pod v2"

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+/backend/run_artifacts/
+/results/
+/work/
+.zephyr-cache/
+build/
+build-*/
+.DS_Store
+!logs/
+!logs/converted/
+!logs/*.csv
+!logs/converted/*.csv
+!/experiments/encoder_test/encoder_test_1.csv

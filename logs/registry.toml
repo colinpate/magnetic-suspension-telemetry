@@ -1,0 +1,586 @@
+schema_version = 1
+
+[profiles.front-pod-v2]
+pipeline = "front"
+record_format = "dual_mag"
+
+[profiles.front-pod-v2.metadata]
+position = "front"
+pod_version = 2
+accelerometer = "lsm6dso32"
+
+[profiles.front-pod-v2.config.signals.angle]
+lag_s = -0.007310391440865912
+
+[profiles.bike-stumpjumper.metadata]
+bike_model = "Specialized Stumpjumper"
+
+[profiles.bike-tr11.metadata]
+bike_model = "Transition TR11"
+
+[profiles.bike-tr11-2025.metadata]
+bike_model = "Transition TR11 2025"
+
+[profiles.bike-slayer.metadata]
+bike_model = "Rocky Mountain Slayer 30 2023"
+
+[profiles.fork-fox36-170.metadata]
+fork_model = "Fox 36"
+front_travel_mm = 170
+
+[profiles.fork-boxxer-200.metadata]
+fork_model = "RockShox Boxxer"
+front_travel_mm = 200
+
+[profiles.front-angle-stumpjumper-v2.config.steps.angle_to_travel]
+hypotenuse = 125.0
+top_adjacent = 113.5
+angle_sign = -1.0
+
+[profiles.front-angle-tr11-boxxer.config.steps.angle_to_travel]
+hypotenuse = 150.0
+top_adjacent = 136.0
+angle_sign = -1.0
+
+[profiles.front-angle-tr11-boxxer-2025.config.steps.angle_to_travel]
+hypotenuse = 150.0
+top_adjacent = 137.24
+angle_sign = -1.0
+
+[profiles.front-angle-slayer-boxxer.config.steps.angle_to_travel]
+hypotenuse = 150.0
+top_adjacent = 138.5
+angle_sign = -1.0
+
+[profiles.front-angle-slayer-boxxer.config.steps.mag_to_travel_model]
+ref_max_offset_delta_mm = 40.0
+
+[profiles.front-angle-slayer-boxxer.config.steps.apply_mag_travel_ref_point]
+ref_max_offset_delta_mm = 40.0
+
+[profiles.front-angle-slayer-boxxer.config.signals.angle]
+mark_bad_samples = false
+
+[profiles.slayer-filtered-alignment-v1.config.steps.filter_pairs]
+allow_empty = true
+
+[profiles.slayer-filtered-alignment-v1.config.steps.filter_colinear]
+allow_underconstrained = true
+
+[profiles.slayer-filtered-alignment-v1.config.steps.correct_lis1_offset]
+allow_empty = true
+
+[profiles.slayer-filtered-alignment-v1.config.steps.correct_lis2_offset]
+allow_empty = true
+
+[profiles.slayer-filtered-alignment-v1.config.steps.accel_rot_from_pairs]
+fixed_rotation_matrix = [[0.894924041399688, 0.01647756812859, -0.445914173214327], [-0.429467114229456, 0.30304761759644, -0.850717426214219], [0.121115473496465, 0.952832950321141, 0.278281172309657]]
+
+[logs.log-0046]
+file = "log-0046.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0048]
+file = "log-0048.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0049]
+file = "log-0049.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0054]
+file = "log-0054.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0055]
+file = "log-0055.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0056]
+file = "log-0056.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0058]
+file = "log-0058.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0063]
+file = "log-0063.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0071_183]
+file = "log-0071_183.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0072_184]
+file = "log-0072_184.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0073_185]
+file = "log-0073_185.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-stumpjumper", "fork-fox36-170", "front-angle-stumpjumper-v2"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0078-valid]
+file = "log-0078-valid.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0078-valid.overrides.steps.angle_to_travel]
+top_zeroangle = -1.534
+
+[logs.log-0079]
+file = "log-0079.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0079.overrides.steps.angle_to_travel]
+top_zeroangle = -1.534
+
+[logs.log-0080-valid]
+file = "log-0080-valid.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0080-valid.overrides.steps.angle_to_travel]
+top_zeroangle = -1.534
+
+[logs.log-0081]
+file = "log-0081.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0081.overrides.steps.angle_to_travel]
+top_zeroangle = -1.534
+
+[logs.log-0098]
+file = "converted/log-0098.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0098.overrides.steps.angle_to_travel]
+top_zeroangle = -1.534
+
+[logs.log-0099]
+file = "converted/log-0099.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0099.overrides.steps.angle_to_travel]
+top_zeroangle = -1.534
+
+[logs.log-0113]
+file = "converted/log-0113.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0113.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0115]
+file = "converted/log-0115.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0115.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0116]
+file = "converted/log-0116.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0116.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0117]
+file = "converted/log-0117.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0117.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0118]
+file = "converted/log-0118.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0118.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0119]
+file = "converted/log-0119.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0119.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0120]
+file = "converted/log-0120.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0120.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0122]
+file = "converted/log-0122.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0122.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0125]
+file = "converted/log-0125.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0125.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0126]
+file = "converted/log-0126.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0126.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0127]
+file = "converted/log-0127.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0127.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0129]
+file = "converted/log-0129.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0129.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0132]
+file = "converted/log-0132.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0132.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0133]
+file = "converted/log-0133.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11-2025", "fork-boxxer-200", "front-angle-tr11-boxxer-2025"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0133.overrides.steps.angle_to_travel]
+top_zeroangle = -1.514
+
+[logs.log-0145-filtered-c01]
+file = "converted/log-0145-filtered-c01.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-slayer", "fork-boxxer-200", "front-angle-slayer-boxxer", "slayer-filtered-alignment-v1"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0145-filtered-c01.overrides.steps.get_mag_baseline]
+fixed_baseline_mG = 1589.8094311506377
+
+[logs.log-0145-filtered-c01.metadata]
+parent_log = "log-0145"
+source_start_index_100hz = 0
+source_stop_index_100hz = 39029
+source_start_row_200hz = 0
+source_stop_row_200hz = 78058
+
+[logs.log-0147-filtered-c01]
+file = "converted/log-0147-filtered-c01.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-slayer", "fork-boxxer-200", "front-angle-slayer-boxxer", "slayer-filtered-alignment-v1"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0147-filtered-c01.overrides.steps.get_mag_baseline]
+fixed_baseline_mG = 1406.2907895982073
+
+[logs.log-0147-filtered-c01.metadata]
+parent_log = "log-0147"
+source_start_index_100hz = 674
+source_stop_index_100hz = 21512
+source_start_row_200hz = 1348
+source_stop_row_200hz = 43024
+
+[logs.log-0147-filtered-c02]
+file = "converted/log-0147-filtered-c02.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-slayer", "fork-boxxer-200", "front-angle-slayer-boxxer", "slayer-filtered-alignment-v1"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0147-filtered-c02.overrides.steps.get_mag_baseline]
+fixed_baseline_mG = 1406.2907895982073
+
+[logs.log-0147-filtered-c02.metadata]
+parent_log = "log-0147"
+source_start_index_100hz = 23132
+source_stop_index_100hz = 61371
+source_start_row_200hz = 46264
+source_stop_row_200hz = 122742
+
+[logs.log-0151-filtered-c01]
+file = "converted/log-0151-filtered-c01.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-slayer", "fork-boxxer-200", "front-angle-slayer-boxxer", "slayer-filtered-alignment-v1"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0151-filtered-c01.overrides.steps.get_mag_baseline]
+fixed_baseline_mG = 1478.5659806981346
+
+[logs.log-0151-filtered-c01.metadata]
+parent_log = "log-0151"
+source_start_index_100hz = 6573
+source_stop_index_100hz = 16564
+source_start_row_200hz = 13146
+source_stop_row_200hz = 33128
+
+[logs.log-0152-filtered-c01]
+file = "converted/log-0152-filtered-c01.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-slayer", "fork-boxxer-200", "front-angle-slayer-boxxer", "slayer-filtered-alignment-v1"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0152-filtered-c01.overrides.steps.get_mag_baseline]
+fixed_baseline_mG = 1504.0831622403791
+
+[logs.log-0152-filtered-c01.metadata]
+parent_log = "log-0152"
+source_start_index_100hz = 0
+source_stop_index_100hz = 16176
+source_start_row_200hz = 0
+source_stop_row_200hz = 32352
+
+[logs.log-0152-filtered-c02]
+file = "converted/log-0152-filtered-c02.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-slayer", "fork-boxxer-200", "front-angle-slayer-boxxer", "slayer-filtered-alignment-v1"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0152-filtered-c02.overrides.steps.get_mag_baseline]
+fixed_baseline_mG = 1504.0831622403791
+
+[logs.log-0152-filtered-c02.metadata]
+parent_log = "log-0152"
+source_start_index_100hz = 31185
+source_stop_index_100hz = 41401
+source_start_row_200hz = 62370
+source_stop_row_200hz = 82801
+
+[logs.log-0155-filtered-c01]
+file = "converted/log-0155-filtered-c01.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-slayer", "fork-boxxer-200", "front-angle-slayer-boxxer", "slayer-filtered-alignment-v1"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0155-filtered-c01.overrides.steps.get_mag_baseline]
+fixed_baseline_mG = 1606.6737633586804
+
+[logs.log-0155-filtered-c01.metadata]
+parent_log = "log-0155"
+source_start_index_100hz = 0
+source_stop_index_100hz = 14580
+source_start_row_200hz = 0
+source_stop_row_200hz = 29160
+
+[logs.log-0168]
+file = "converted/log-0168.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0168.overrides.steps.angle_to_travel]
+hypotenuse = 130
+top_adjacent = 122
+top_zeroangle = -3.551
+
+[logs.log-0168.metadata]
+bike_model = "Propain Tyee 6"
+front_travel_mm = 170
+fork_model = "RockShox Zeb Ultimate"
+
+[logs.log-0170]
+file = "converted/log-0170.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0170.overrides.steps.angle_to_travel]
+hypotenuse = 130
+top_adjacent = 122
+top_zeroangle = -3.551
+
+[logs.log-0170.metadata]
+bike_model = "Propain Tyee 6"
+front_travel_mm = 170
+fork_model = "RockShox Zeb Ultimate"
+
+[logs.log-0172]
+file = "converted/log-0172.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0172.overrides.steps.angle_to_travel]
+hypotenuse = 130
+top_adjacent = 122
+top_zeroangle = -3.551
+
+[logs.log-0172.metadata]
+bike_model = "Propain Tyee 6"
+front_travel_mm = 170
+fork_model = "RockShox Zeb Ultimate"
+
+[logs.log-0169-first-450s]
+file = "converted/log-0169-first-450s.csv"
+status = "usable"
+profiles = ["front-pod-v2", "bike-tr11", "fork-boxxer-200", "front-angle-tr11-boxxer"]
+pipeline = "front"
+record_format = "dual_mag"
+sets = ["front-default"]
+
+[logs.log-0169-first-450s.overrides.steps.angle_to_travel]
+hypotenuse = 130
+top_adjacent = 122
+top_zeroangle = -3.551
+
+[logs.log-0169-first-450s.metadata]
+bike_model = "Propain Tyee 6"
+front_travel_mm = 170
+fork_model = "RockShox Zeb Ultimate"
+parent_log = "log-0169"
+source_start_row_200hz = 0
+source_stop_row_200hz = 90001
